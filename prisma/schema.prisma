@@ -1,0 +1,79 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        Int      @id @default(autoincrement())
+  email     String   @unique
+  nom       String
+  password  String 
+  photoUrl  String?
+  createdAt DateTime @default(now())
+  sessions  Session[]
+  participations Participation[]
+  messages       Message[]
+  hiddenMessages HiddenMessage[]
+}
+
+model Session {
+  id           Int      @id @default(autoincrement())
+  titre        String
+  dateDebut    DateTime
+  dateFin      DateTime
+  estPublique  Boolean  @default(false)
+  userId       Int
+  user         User     @relation(fields: [userId], references: [id])
+  participations Participation[]
+  messages Message[]
+}
+
+model Participation {
+  id        Int      @id @default(autoincrement())
+  sessionId Int
+  userId    Int
+  status    String   @default("EN_ATTENTE") // "EN_ATTENTE", "ACCEPTE", "REFUSE"
+  session   Session  @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([sessionId, userId]) // Empêche de demander 2 fois la même session
+}
+
+model Message {
+  id        Int      @id @default(autoincrement())
+  text      String
+  userName  String
+  time      String
+  isRead    Boolean  @default(false)
+  createdAt DateTime @default(now())
+  isDeleted   Boolean  @default(false)  
+  sessionId Int
+  session   Session  @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  
+  userId    Int      // <--- On lie aussi à l'ID de l'utilisateur
+  user      User     @relation(fields: [userId], references: [id])
+  
+  fileUrl  String?
+  fileName String?
+  hiddenBy    HiddenMessage[]
+}
+
+model HiddenMessage {
+  id        Int      @id @default(autoincrement())
+  messageId Int
+  userId    Int
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  message   Message  @relation(fields: [messageId], references: [id], onDelete: Cascade)
+
+  @@unique([messageId, userId]) // Un utilisateur ne peut cacher un message qu'une fois
+}

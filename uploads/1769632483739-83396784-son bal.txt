@@ -1,0 +1,55 @@
+| Bande de fréquence | Réglage recommandé | Raison                                  |
+| ------------------ | ------------------ | --------------------------------------- |
+| 25 Hz              | 0 dB               | Sub extrême, souvent inutile dehors     |
+| 40 Hz              | +2 dB              | Renforce les graves ressentis           |
+| 63 Hz              | +3 dB              | Basses profondes                        |
+| 100 Hz             | +2 dB              | Kick / punch grave                      |
+| 160 Hz             | +1 dB              | Corps de la basse                       |
+| 250 Hz             | 0 à –2 dB          | Trop ici = son « étouffé »              |
+| 400 Hz             | –2 dB              | Diminue effet « boueux »                |
+| 630 Hz             | –1 dB              | Allège les bas-médiums                  |
+| 1 kHz              | 0 dB               | Centre voix                             |
+| 1,6 kHz            | +1 dB              | Clarté vocale                           |
+| 2,5 kHz            | +1 à +2 dB         | Attaque instruments                     |
+| 4 kHz              | +1 dB              | Définition des voix, guitares           |
+| 6,3 kHz            | +1 dB              | Présence, cymbales                      |
+| 10 kHz             | 0 dB               | Brillance, attention aux sifflements    |
+| 16 kHz             | 0 dB               | Air, mais inutile si enceintes limitées |
+
+
+
+31 BANDES
+
+| Fréquence (Hz) | Réglage recommandé | Rôle / Son                      |
+| -------------- | ------------------ | ------------------------------- |
+| 20 Hz          | 0 dB               | Sub grave profond (peu audible) |
+| 25 Hz          | 0 dB               | Vibrations très basses          |
+| 31.5 Hz        | +2 dB              | Graves très profonds            |
+| 40 Hz          | +3 dB              | Bass drum, ressenti corporel    |
+| 50 Hz          | +2 dB              | Kick, subs                      |
+| 63 Hz          | +2 dB              | Bas du kick, basse              |
+| 80 Hz          | +1 dB              | Basse ronde                     |
+| 100 Hz         | +2 dB              | Basse, voix graves              |
+| 125 Hz         | +1 dB              | Corps des instruments graves    |
+| 160 Hz         | 0 dB               | Transition grave → médium       |
+| 200 Hz         | –1 dB              | Peut donner un son "boueux"     |
+| 250 Hz         | –2 dB              | Basses mal définies             |
+| 315 Hz         | –2 dB              | Trop ici = son "étouffé"        |
+| 400 Hz         | –1 dB              | Netoyage de médiums bas         |
+| 500 Hz         | 0 dB               | Début clarté des voix           |
+| 630 Hz         | 0 dB               | Présence médiums                |
+| 800 Hz         | 0 dB               | Instrument principal            |
+| 1 kHz          | +1 dB              | Centre de la voix humaine       |
+| 1.25 kHz       | +1 dB              | Clarté des voix                 |
+| 1.6 kHz        | +1 dB              | Guitares, voix hautes           |
+| 2 kHz          | +1 dB              | Articulation                    |
+| 2.5 kHz        | +1 dB              | Présence, punch                 |
+| 3.15 kHz       | +1 dB              | Définition                      |
+| 4 kHz          | +1 dB              | Aigus perçants                  |
+| 5 kHz          | +1 dB              | Cymbales, sifflantes            |
+| 6.3 kHz        | +1 dB              | Sss, Tch, clarté vocale         |
+| 8 kHz          | 0 dB               | Brillance, peut être agressif   |
+| 10 kHz         | 0 dB               | "Air", légèreté                 |
+| 12.5 kHz       | 0 dB               | Hautes harmoniques              |
+| 16 kHz         | 0 dB               | Haut du spectre, détails        |
+| 20 kHz         | 0 dB               | Inaudible, inutile à corriger   |
